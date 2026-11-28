@@ -89,7 +89,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .bio .short .lab { margin-bottom: 12px; }
 .crabwrap { position: relative; }
 .cr2 { position: absolute; right: 8px; bottom: 6px; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(30,30,30,.85); background: rgba(240,234,219,.7); padding: 2px 5px; border-radius: 2px; }
-.pitchside .crab { height: 300px; }
+.pitchside .crab { height: 212px; }
 .bio .panel.why { margin-top: 14px; padding: 18px 22px 14px; }
 .bio .why .whyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .bio .why .whyhead .lab { margin: 0; font-size: 10px; }
