@@ -169,6 +169,9 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .cut img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ncols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 16px; }
 .nrow { padding: 12px 0; border-top: 1px solid rgba(216,209,191,.2); }
+.nph { position: relative; margin-top: 12px; border-radius: 3px; overflow: hidden; }
+.nph img { width: 100%; height: auto; display: block; }
+.nph span { position: absolute; left: 6px; bottom: 5px; font-size: 8px; letter-spacing: .12em; text-transform: uppercase; color: #F0EADB; background: rgba(16,15,12,.65); padding: 2px 5px; border-radius: 2px; }
 .nw { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: #BCA38F; margin-bottom: 4px; min-height: 13px; }
 .nt { font-family: "Instrument Serif", Georgia, serif; font-size: 21px; line-height: 1.22; color: #F0EADB; }
 .audience .scrim { background: rgba(16,15,12,.55); }
@@ -389,12 +392,14 @@ function buildHtml(C, pitch) {
     '<div class="col"><div class="panel"><div class="lab">' + (pitch && pitch.bring ? esc(pitch.bringLabel || 'What I would bring') : 'Deliverables') + '</div>' +
     rowsHtml(pitch && pitch.bring ? pitch.bring : K.services, 'name', 'detail') +
     (!pitch && K.servicesNote ? '<p class="note">' + inl(K.servicesNote) + '</p>' : '') + '</div>' +
-    '<div class="panel"><div class="lab">Partners</div>' + rowsHtml(K.partners, 'name', 'detail') + '</div></div>' +
+    '<div class="panel"><div class="lab">Partners</div>' + rowsHtml((K.partners || []).concat((pitch && pitch.partnersExtra) || []), 'name', 'detail') + '</div></div>' +
     credit(P.deliver) + foot(7) + '</section>');
 
   /* 8 — recent news and future projects */
   const newsList = list => (list || []).filter(x => x && String(x.text || '').trim()).map(x =>
-    '<div class="nrow"><div class="nw">' + esc(x.when || '') + '</div><div class="nt">' + inl(x.text) + '</div></div>').join('');
+    '<div class="nrow"><div class="nw">' + esc(x.when || '') + '</div><div class="nt">' + inl(x.text) + '</div>' +
+      (pitch && pitch.newsPhoto && String(x.text).indexOf(pitch.newsPhoto.match) >= 0
+        ? '<div class="nph"><img src="/' + esc(pitch.newsPhoto.image) + '" alt=""><span>' + esc(pitch.newsPhoto.credit || '') + '</span></div>' : '') + '</div>').join('');
   if ((K.news || []).length || (K.upcoming || []).length) {
     pages.push('<section class="pg next">' + bgBlock(P.next) +
       '<div class="panel"><div class="lab">' + esc(K.nextLabel || 'Recent news and future projects') + '</div>' +
