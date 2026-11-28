@@ -72,7 +72,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .cover .sup { position: absolute; left: 56px; bottom: 52px; display: flex; align-items: center; gap: 22px; }
 .cover .sup img { height: 62px; width: auto; }
 .cover .sup img.wide { height: 40px; }
-.cover .sup img.lsp { height: 50px; width: auto; }
+.cover .sup img.lsp { height: 50px; width: auto; position: relative; top: -7px; }
 .cover .sup .nm { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #D8D1BF; }
 .cover .stack { position: absolute; left: 56px; bottom: 140px; }
 
