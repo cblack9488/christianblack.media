@@ -89,15 +89,17 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .bio .short .lab { margin-bottom: 12px; }
 .crabwrap { position: relative; }
 .cr2 { position: absolute; right: 8px; bottom: 6px; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(30,30,30,.85); background: rgba(240,234,219,.7); padding: 2px 5px; border-radius: 2px; }
-.pitchbio .panel:not(.whybox) { top: 44px; height: 480px; padding: 26px 34px; }
-.pitchbio .panel:not(.whybox) p { font-size: 11px; line-height: 1.42; margin-bottom: 7px; }
-.pitchbio .side { top: 44px; }
-.pitchside .crab { height: 228px; }
-.lcard { margin-top: 14px; height: 238px; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 22px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
-.lcard img { width: 100%; height: auto; max-height: 100%; object-fit: contain; }
-.bio .panel.whybox { position: absolute; left: 56px; right: 56px; bottom: 54px; top: auto; width: auto; height: auto; padding: 22px 36px 14px; }
+.pitchbio .stackcol { position: absolute; left: 56px; right: 56px; top: 44px; bottom: 54px; display: flex; flex-direction: column; gap: 14px; }
+.pitchbio .toprow { display: flex; gap: 30px; align-items: stretch; }
+.pitchbio .toprow > .panel { position: static; width: 668px; height: auto; padding: 24px 32px; flex: none; }
+.pitchbio .toprow > .panel p { font-size: 10.8px; line-height: 1.42; margin-bottom: 7px; }
+.pitchbio .side { position: static; width: 246px; display: flex; flex-direction: column; }
+.pitchside .crab { width: 246px; height: 180px; }
+.lcard { margin-top: 14px; flex: 1; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+.lcard img { width: 100%; height: auto; }
+.bio .panel.whybox { position: static; width: auto; height: auto; padding: 20px 34px 14px; margin-top: auto; }
 .whybox .lab { margin-bottom: 10px; font-size: 12px; }
-.bio .whybox p { font-size: 16px; line-height: 1.46; color: #F0EADB; margin: 0; }
+.bio .whybox p { font-size: 15.5px; line-height: 1.46; color: #F0EADB; margin: 0; }
 .bio .panel.why { margin-top: 14px; padding: 18px 22px 14px; }
 .bio .why .whyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .bio .why .whyhead .lab { margin: 0; font-size: 10px; }
@@ -158,7 +160,9 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .whypg .logo img { width: 100%; height: auto; display: block; }
 .audience.pitch .col2 { position: absolute; left: 56px; right: 56px; top: 36px; display: flex; flex-direction: column; gap: 14px; }
 .audience.pitch .panel { position: static; padding: 22px 34px 16px; }
-.audience.pitch .stats.four { margin-bottom: 18px; }
+.audience.pitch .stats.four { margin-bottom: 18px; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.audience.pitch .stat .sv { font-size: 42px; }
+.audience.pitch .stat .sn { font-size: 11px; }
 .audience.pitch .row { padding: 7px 0; }
 .audience.pitch .bar { margin-bottom: 8px; }
 .cut { position: absolute; background: #F0EADB; padding: 9px 9px 34px; box-shadow: 0 8px 22px rgba(0,0,0,.55); z-index: 3; }
@@ -322,6 +326,7 @@ function buildHtml(C, pitch) {
 
   /* 2 — biography + crab pose + short bio */
   pages.push('<section class="pg bio' + (pitch ? ' pitchbio' : '') + '">' + bgBlock(P.bio) +
+    (pitch ? '<div class="stackcol"><div class="toprow">' : '') +
     '<div class="panel"><div class="lab">Biography</div>' + paras(K.bio) + '</div>' +
     '<div class="side' + (pitch ? ' pitchside' : '') + '">' + (() => {
       const cp = (pitch && pitch.bioPhoto) ? pitch.bioPhoto : P.crab;
@@ -330,7 +335,7 @@ function buildHtml(C, pitch) {
     })() +
     (pitch ? (pitch.logo ? '<div class="lcard"><img src="/' + esc(pitch.logo) + '" alt="La Sportiva"></div>' : '')
       : (K.shortBio ? '<div class="panel short"><div class="lab">Short bio</div><p>' + inl(K.shortBio) + '</p></div>' : '')) +
-    '</div>' + (pitch ? '<div class="panel whybox"><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div>' : '') +
+    '</div>' + (pitch ? '</div><div class="panel whybox"><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div></div>' : '') +
     credit(P.bio) + foot(2) + '</section>');
 
   /* 3 — climbing highlights, one photograph each */
@@ -364,8 +369,9 @@ function buildHtml(C, pitch) {
   /* 6 — audience (Instagram insights) */
   const I = K.insights;
   if (I) {
-    const hs = (I.headline || []).map(h => '<div class="stat"><div class="sv disp">' + esc(h.value) + '</div><div class="sl">' + esc(h.label) + '</div>' +
-      (h.note ? '<div class="sn">' + esc(h.note) + '</div>' : '') + '</div>').join('');
+    const filmStat = pitch ? (K.reach || []).find(r => /film/i.test(r.label || '')) : null;
+    const hs = (I.headline || []).concat(filmStat ? [{ value: filmStat.value, label: filmStat.label, note: filmStat.note, md: true }] : []).map(h => '<div class="stat"><div class="sv disp">' + esc(h.value) + '</div><div class="sl">' + (h.md ? inl(h.label) : esc(h.label)) + '</div>' +
+      (h.note ? '<div class="sn">' + (h.md ? inl(h.note) : esc(h.note)) + '</div>' : '') + '</div>').join('');
     const pubsPanel = '<div class="panel"><div class="lab">Publications</div>' + rowsHtml(K.publications, 'name', 'detail') + '</div>';
     pages.push('<section class="pg audience' + (pitch ? ' pitch' : '') + '">' + bgBlock(P.audience) + (pitch ? '<div class="col2">' : '') +
       '<div class="panel"><div class="lab">Audience · ' + esc(I.source || 'Instagram') + ' ' + esc(I.handle || '') + ' · ' + esc(I.period || '') + '</div>' +
