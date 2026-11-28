@@ -377,7 +377,7 @@ function buildHtml(C, pitch) {
     '<div class="panel"><div class="lab">Let’s work together!</div><h2 class="disp">Have fun, be safe, look cool, more crab!</h2>' +
     '<div class="reach2">' + (SITE.email ? '<a class="mail" href="mailto:' + esc(SITE.email) + '">' + esc(SITE.email) + '</a>' : '') +
     '<span class="meta"><a href="' + siteUrl + '">' + esc(domain) + '</a>' + (social ? social : '') + '</span></div>' +
-    '<div class="meta rates">Rates and availability on request</div></div>' + credit(P.contact) + foot(9) + '</section>');
+    '</div>' + credit(P.contact) + foot(9) + '</section>');
 
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>' + esc((K.title || 'Christian Black') + ' — Media kit') + '</title>' +
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">' +
