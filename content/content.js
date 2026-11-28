@@ -620,7 +620,8 @@ window.CB_CONTENT = {
           "image": "images/lasportiva-bio.jpg",
           "focus": "60% 55%",
           "credit": "Photo · Vitaliy Musiyenko"
-        }
+        },
+        "coverLogo": "images/lasportiva-logo-light.png"
       }
     },
     "outreachCutout": "images/outreach-screening.jpg"

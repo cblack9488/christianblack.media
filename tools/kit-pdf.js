@@ -72,6 +72,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .cover .sup { position: absolute; left: 56px; bottom: 52px; display: flex; align-items: center; gap: 22px; }
 .cover .sup img { height: 62px; width: auto; }
 .cover .sup img.wide { height: 40px; }
+.cover .sup img.lsp { height: 50px; width: auto; }
 .cover .sup .nm { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #D8D1BF; }
 .cover .stack { position: absolute; left: 56px; bottom: 140px; }
 
@@ -306,7 +307,8 @@ function buildHtml(C, pitch) {
     '<div class="reachme">' + (SITE.email ? '<a href="mailto:' + esc(SITE.email) + '">' + esc(SITE.email) + '</a>' : '') +
     '<a href="' + siteUrl + '">' + esc(domain) + '</a></div></div>' +
     '<div class="sup"><span class="lab">Supported by</span>' +
-    (supLogo ? '<a href="' + esc(K.supportUrl || siteUrl) + '" style="border:0">' + supLogo + '</a>' : '') + extras + '</div></div>' +
+    (supLogo ? '<a href="' + esc(K.supportUrl || siteUrl) + '" style="border:0">' + supLogo + '</a>' : '') + extras +
+    (pitch && pitch.coverLogo ? '<span class="nm">and maybe</span><img class="lsp" src="/' + esc(pitch.coverLogo) + '" alt="La Sportiva"><span class="nm">??</span>' : '') + '</div></div>' +
     (pitch && pitch.coverCutout ? '<div class="cut" style="left:56px;top:40px;width:400px;height:300px;transform:rotate(-3deg)"><img src="/' + esc(pitch.coverCutout) + '" alt=""></div>' : '') +
     credit(P.cover) + '</section>');
 
