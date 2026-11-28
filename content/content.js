@@ -596,7 +596,26 @@ window.CB_CONTENT = {
         "file": "christian-black-media-kit-la-sportiva.pdf",
         "text": "As an athlete for La Sportiva, I am interested in representing the brand through my broad range of athletic and creative skills. La Sportiva has been my footwear of choice for over a decade of my climbing and has offered gear support on major trips, including two trips to the Indian Himalaya. I would love to partner with a company that has shown they believe in me and use the athlete platform to give back. More than anything I hope to feel supported in pushing my own limits, mentoring the next generation of climbers and creating captivating stories to tell along the way. I hope we can do it together!",
         "logo": "images/lasportiva-logo.png",
-        "coverCutout": "images/lasportiva-cover.jpg"
+        "coverCutout": "images/lasportiva-cover.jpg",
+        "bringLabel": "What I would bring to La Sportiva",
+        "bring": [
+          {
+            "name": "Gear testing and feedback",
+            "detail": "Hands-on testing in big-wall free climbing, alpine and expedition use, written up with the same detail as my [gear reviews and testing](https://gearjunkie.com/author/cblack)."
+          },
+          {
+            "name": "Photo and film",
+            "detail": "Photography and film from every trip, shared with La Sportiva, from [All Grown Up](https://www.youtube.com/watch?v=6xC_V8TsYxM) to the upcoming *Know Thyself* and [CONTENT](https://drive.google.com/file/d/1SJcqGKnnGkuK8GuBYyIP7Iv_irTyRzy-/view)."
+          },
+          {
+            "name": "Storytelling",
+            "detail": "[Essays, features and trip reports](https://christianblack.media/journal.html) that carry the gear into the story, plus [instructional articles](https://www.climbing.com/byline/christian-black/)."
+          },
+          {
+            "name": "Community and mentorship",
+            "detail": "Free self-rescue clinics and film screenings, and mentoring the next generation of climbers."
+          }
+        ]
       }
     },
     "outreachCutout": "images/outreach-screening.jpg"

@@ -133,12 +133,17 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .deliver .note { margin-top: 10px; }
 .next .scrim { background: linear-gradient(90deg, rgba(16,15,12,.78) 0%, rgba(16,15,12,.35) 100%); }
 .next .panel { position: absolute; left: 56px; right: 56px; top: 150px; padding: 34px 38px; }
-.next.pitch .panel { top: 48px; padding: 26px 34px; }
-.next .panel.why { top: auto; bottom: 48px; padding: 26px 36px 20px; display: grid; grid-template-columns: 1fr 200px; column-gap: 36px; align-items: center; }
-.why .lab { margin-bottom: 12px; font-size: 13px; }
-.why p { font-size: 20px; line-height: 1.45; color: #F0EADB; margin-bottom: 0; }
-.why .logo { background: #fff; border-radius: 10px; padding: 14px; text-align: center; }
-.why .logo img { width: 100%; height: auto; display: block; }
+.whypg .scrim { background: linear-gradient(90deg, rgba(16,15,12,.74) 0%, rgba(16,15,12,.28) 100%); }
+.whypg .panel { position: absolute; left: 56px; top: 56px; width: 660px; padding: 38px 46px 30px; }
+.whypg .lab { margin-bottom: 18px; font-size: 13px; }
+.whypg p { font-size: 25px; line-height: 1.48; color: #F0EADB; margin-bottom: 0; }
+.whypg .logo { position: absolute; right: 56px; top: 56px; width: 250px; background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 8px 22px rgba(0,0,0,.45); }
+.whypg .logo img { width: 100%; height: auto; display: block; }
+.audience.pitch .col2 { position: absolute; left: 56px; right: 56px; top: 36px; display: flex; flex-direction: column; gap: 14px; }
+.audience.pitch .panel { position: static; padding: 22px 34px 16px; }
+.audience.pitch .stats.four { margin-bottom: 18px; }
+.audience.pitch .row { padding: 7px 0; }
+.audience.pitch .bar { margin-bottom: 8px; }
 .cut { position: absolute; background: #F0EADB; padding: 9px 9px 34px; box-shadow: 0 8px 22px rgba(0,0,0,.55); z-index: 3; }
 .cut img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ncols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 16px; }
@@ -276,9 +281,9 @@ function buildHtml(C, pitch) {
   const domain = SITE.domain || 'christianblack.media';
   const siteUrl = 'https://' + domain + '/';
   const pages = [];
-  const total = 9;
+  const total = '@@TOT@@';
   const foot = n => '<div class="pageno">' + esc(K.title || SITE.name || 'Christian Black') + ' &nbsp;·&nbsp; Media kit &nbsp;·&nbsp; ' +
-    '<a href="' + siteUrl + '">' + esc(domain) + '</a> &nbsp;·&nbsp; ' + n + ' / ' + total + '</div>';
+    '<a href="' + siteUrl + '">' + esc(domain) + '</a> &nbsp;·&nbsp; @@PN@@ / ' + total + '</div>';
 
   /* 1 — cover */
   const supLogo = (C.site.support && C.site.support.logo) ? '<img src="/' + esc(C.site.support.logo) + '" alt="">' : '';
@@ -296,6 +301,13 @@ function buildHtml(C, pitch) {
     (supLogo ? '<a href="' + esc(K.supportUrl || siteUrl) + '" style="border:0">' + supLogo + '</a>' : '') + extras + '</div></div>' +
     (pitch && pitch.coverCutout ? '<div class="cut" style="left:56px;top:40px;width:400px;height:300px;transform:rotate(-3deg)"><img src="/' + esc(pitch.coverCutout) + '" alt=""></div>' : '') +
     credit(P.cover) + '</section>');
+
+  if (pitch) {
+    pages.push('<section class="pg whypg">' + bgBlock(P.reach) +
+      '<div class="panel"><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div>' +
+      (pitch.logo ? '<div class="logo"><img src="/' + esc(pitch.logo) + '" alt="La Sportiva"></div>' : '') +
+      credit(P.reach) + foot() + '</section>');
+  }
 
   /* 2 — biography + crab pose + short bio */
   pages.push('<section class="pg bio">' + bgBlock(P.bio) +
@@ -328,7 +340,7 @@ function buildHtml(C, pitch) {
   const stats = (K.reach || []).map(s =>
     '<div class="stat"><div class="sv disp">' + esc(s.value) + '</div><div class="sl">' + inl(s.label) + '</div>' +
     (s.note ? '<div class="sn">' + inl(s.note) + '</div>' : '') + '</div>').join('');
-  pages.push('<section class="pg reach">' + bgBlock(P.reach) +
+  if (!pitch) pages.push('<section class="pg reach">' + bgBlock(P.reach) +
     '<div class="panel" style="top:56px"><div class="lab">Social reach</div><div class="stats">' + stats + '</div></div>' +
     '<div class="panel" style="top:324px"><div class="lab">Publications</div>' + rowsHtml(K.publications, 'name', 'detail') + '</div>' +
     credit(P.reach) + foot(5) + '</section>');
@@ -338,7 +350,8 @@ function buildHtml(C, pitch) {
   if (I) {
     const hs = (I.headline || []).map(h => '<div class="stat"><div class="sv disp">' + esc(h.value) + '</div><div class="sl">' + esc(h.label) + '</div>' +
       (h.note ? '<div class="sn">' + esc(h.note) + '</div>' : '') + '</div>').join('');
-    pages.push('<section class="pg audience">' + bgBlock(P.audience) +
+    const pubsPanel = '<div class="panel"><div class="lab">Publications</div>' + rowsHtml(K.publications, 'name', 'detail') + '</div>';
+    pages.push('<section class="pg audience' + (pitch ? ' pitch' : '') + '">' + bgBlock(P.audience) + (pitch ? '<div class="col2">' : '') +
       '<div class="panel"><div class="lab">Audience · ' + esc(I.source || 'Instagram') + ' ' + esc(I.handle || '') + ' · ' + esc(I.period || '') + '</div>' +
       '<div class="stats four">' + hs + '</div>' +
       '<div class="cols">' +
@@ -346,13 +359,14 @@ function buildHtml(C, pitch) {
       '<div><div class="lab sm">Top countries</div>' + bars(I.countries || []) + '</div>' +
       '<div><div class="lab sm">Gender</div>' + bars(I.gender || []) +
       '<div class="lab sm" style="margin-top:20px">Views by format</div>' + bars(I.formats || [], 'k') + '</div>' +
-      '</div></div>' + credit(P.audience) + foot(6) + '</section>');
+      '</div></div>' + (pitch ? pubsPanel + '</div>' : '') + credit(P.audience) + foot(6) + '</section>');
   }
 
   /* 7 — deliverables + partners */
   pages.push('<section class="pg deliver">' + bgBlock(P.deliver) +
-    '<div class="col"><div class="panel"><div class="lab">Deliverables</div>' + rowsHtml(K.services, 'name', 'detail') +
-    (K.servicesNote ? '<p class="note">' + inl(K.servicesNote) + '</p>' : '') + '</div>' +
+    '<div class="col"><div class="panel"><div class="lab">' + (pitch && pitch.bring ? esc(pitch.bringLabel || 'What I would bring') : 'Deliverables') + '</div>' +
+    rowsHtml(pitch && pitch.bring ? pitch.bring : K.services, 'name', 'detail') +
+    (!pitch && K.servicesNote ? '<p class="note">' + inl(K.servicesNote) + '</p>' : '') + '</div>' +
     '<div class="panel"><div class="lab">Partners</div>' + rowsHtml(K.partners, 'name', 'detail') + '</div></div>' +
     credit(P.deliver) + foot(7) + '</section>');
 
@@ -360,13 +374,11 @@ function buildHtml(C, pitch) {
   const newsList = list => (list || []).filter(x => x && String(x.text || '').trim()).map(x =>
     '<div class="nrow"><div class="nw">' + esc(x.when || '') + '</div><div class="nt">' + inl(x.text) + '</div></div>').join('');
   if ((K.news || []).length || (K.upcoming || []).length) {
-    pages.push('<section class="pg next' + (pitch ? ' pitch' : '') + '">' + bgBlock(P.next) +
+    pages.push('<section class="pg next">' + bgBlock(P.next) +
       '<div class="panel"><div class="lab">' + esc(K.nextLabel || 'Recent news and future projects') + '</div>' +
       '<div class="ncols"><div><div class="lab sm">Recent news</div>' + newsList(K.news) + '</div>' +
       '<div><div class="lab sm">Upcoming projects</div>' + newsList(K.upcoming) + '</div>' +
       ((K.creative || []).length ? '<div><div class="lab sm">Creative projects</div>' + newsList(K.creative) + '</div>' : '') + '</div></div>' +
-      (pitch ? '<div class="panel why"><div><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div>' +
-        (pitch.logo ? '<div class="logo"><img src="/' + esc(pitch.logo) + '" alt="La Sportiva"></div>' : '') + '</div>' : '') +
       credit(P.next) + foot(8) + '</section>');
   }
 
@@ -381,7 +393,7 @@ function buildHtml(C, pitch) {
 
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>' + esc((K.title || 'Christian Black') + ' — Media kit') + '</title>' +
     '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">' +
-    '<style>' + CSS + '</style></head><body>' + pages.join('\n') + '</body></html>';
+    '<style>' + CSS + '</style></head><body>' + pages.map((pg, i) => pg.replace('@@PN@@', i + 1)).join('\n').replace(/@@TOT@@/g, pages.length) + '</body></html>';
 }
 
 module.exports = async function buildKitPdf(opts) {
