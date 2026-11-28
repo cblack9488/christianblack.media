@@ -169,6 +169,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .cut img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ncols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 16px; }
 .nrow { padding: 12px 0; border-top: 1px solid rgba(216,209,191,.2); }
+.next.topnews .panel { top: 36px; }
 .nph { position: relative; margin-top: 12px; border-radius: 3px; overflow: hidden; }
 .nph img { width: 100%; height: auto; display: block; }
 .nph span { position: absolute; left: 6px; bottom: 5px; font-size: 8px; letter-spacing: .12em; text-transform: uppercase; color: #F0EADB; background: rgba(16,15,12,.65); padding: 2px 5px; border-radius: 2px; }
@@ -401,12 +402,13 @@ function buildHtml(C, pitch) {
       (pitch && pitch.newsPhoto && String(x.text).indexOf(pitch.newsPhoto.match) >= 0
         ? '<div class="nph"><img src="/' + esc(pitch.newsPhoto.image) + '" alt=""><span>' + esc(pitch.newsPhoto.credit || '') + '</span></div>' : '') + '</div>').join('');
   if ((K.news || []).length || (K.upcoming || []).length) {
-    pages.push('<section class="pg next">' + bgBlock(P.next) +
+    const nextBg = (pitch && pitch.newsBg) ? pitch.newsBg : P.next;
+    pages.push('<section class="pg next' + (pitch && pitch.newsBg ? ' topnews' : '') + '">' + bgBlock(nextBg) +
       '<div class="panel"><div class="lab">' + esc(K.nextLabel || 'Recent news and future projects') + '</div>' +
       '<div class="ncols"><div><div class="lab sm">Recent news</div>' + newsList(K.news) + '</div>' +
       '<div><div class="lab sm">Upcoming projects</div>' + newsList(K.upcoming) + '</div>' +
       ((K.creative || []).length ? '<div><div class="lab sm">Creative projects</div>' + newsList(K.creative) + '</div>' : '') + '</div></div>' +
-      credit(P.next) + foot(8) + '</section>');
+      credit(nextBg) + foot(8) + '</section>');
   }
 
   /* 7 — contact */

@@ -621,11 +621,6 @@ window.CB_CONTENT = {
           "focus": "center"
         },
         "coverLogo": "images/lasportiva-logo-light.png",
-        "newsPhoto": {
-          "match": "Chaukhamba",
-          "image": "images/lasportiva-bio.jpg",
-          "credit": "Photo · Vitaliy Musiyenko"
-        },
         "partnersExtra": [
           {
             "name": "[La Sportiva](https://www.lasportiva.com)",
@@ -635,7 +630,12 @@ window.CB_CONTENT = {
             "name": "[Blue Ice](https://www.blueice.com)",
             "detail": "Expedition gear support to Chaukhamba 3, 2026"
           }
-        ]
+        ],
+        "newsBg": {
+          "image": "images/lasportiva-bio.jpg",
+          "focus": "62% 50%",
+          "credit": "Photo · Vitaliy Musiyenko"
+        }
       }
     },
     "outreachCutout": "images/outreach-screening.jpg"
