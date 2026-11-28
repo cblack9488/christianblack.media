@@ -89,7 +89,15 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .bio .short .lab { margin-bottom: 12px; }
 .crabwrap { position: relative; }
 .cr2 { position: absolute; right: 8px; bottom: 6px; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(30,30,30,.85); background: rgba(240,234,219,.7); padding: 2px 5px; border-radius: 2px; }
-.pitchside .crab { height: 212px; }
+.pitchbio .panel:not(.whybox) { top: 44px; height: 480px; padding: 26px 34px; }
+.pitchbio .panel:not(.whybox) p { font-size: 11px; line-height: 1.42; margin-bottom: 7px; }
+.pitchbio .side { top: 44px; }
+.pitchside .crab { height: 228px; }
+.lcard { margin-top: 14px; height: 238px; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 22px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+.lcard img { width: 100%; height: auto; max-height: 100%; object-fit: contain; }
+.bio .panel.whybox { position: absolute; left: 56px; right: 56px; bottom: 54px; top: auto; width: auto; height: auto; padding: 22px 36px 14px; }
+.whybox .lab { margin-bottom: 10px; font-size: 12px; }
+.bio .whybox p { font-size: 16px; line-height: 1.46; color: #F0EADB; margin: 0; }
 .bio .panel.why { margin-top: 14px; padding: 18px 22px 14px; }
 .bio .why .whyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .bio .why .whyhead .lab { margin: 0; font-size: 10px; }
@@ -313,17 +321,17 @@ function buildHtml(C, pitch) {
     credit(P.cover) + '</section>');
 
   /* 2 — biography + crab pose + short bio */
-  pages.push('<section class="pg bio">' + bgBlock(P.bio) +
+  pages.push('<section class="pg bio' + (pitch ? ' pitchbio' : '') + '">' + bgBlock(P.bio) +
     '<div class="panel"><div class="lab">Biography</div>' + paras(K.bio) + '</div>' +
     '<div class="side' + (pitch ? ' pitchside' : '') + '">' + (() => {
       const cp = (pitch && pitch.bioPhoto) ? pitch.bioPhoto : P.crab;
       return cp && cp.image ? '<div class="crabwrap"><img class="crab" src="/' + esc(cp.image) + '" style="object-position:' + esc(cp.focus || 'center') + '" alt="">' +
         (pitch && pitch.bioPhoto && cp.credit ? '<div class="cr2">' + esc(cp.credit) + '</div>' : '') + '</div>' : '';
     })() +
-    (pitch ? '<div class="panel short why"><div class="whyhead"><div class="lab">' + esc(pitch.title) + '</div>' +
-        (pitch.logo ? '<img class="wlogo" src="/' + esc(pitch.logo) + '" alt="La Sportiva">' : '') + '</div>' + paras(pitch.text) + '</div>'
+    (pitch ? (pitch.logo ? '<div class="lcard"><img src="/' + esc(pitch.logo) + '" alt="La Sportiva"></div>' : '')
       : (K.shortBio ? '<div class="panel short"><div class="lab">Short bio</div><p>' + inl(K.shortBio) + '</p></div>' : '')) +
-    '</div>' + credit(P.bio) + foot(2) + '</section>');
+    '</div>' + (pitch ? '<div class="panel whybox"><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div>' : '') +
+    credit(P.bio) + foot(2) + '</section>');
 
   /* 3 — climbing highlights, one photograph each */
   const tiles = (K.highlights || []).slice(0, 4).map(h => {

@@ -594,7 +594,7 @@ window.CB_CONTENT = {
       "laSportiva": {
         "title": "Why La Sportiva?",
         "file": "christian-black-media-kit-la-sportiva.pdf",
-        "text": "As an athlete for La Sportiva, I am interested in representing the brand through my broad range of athletic and creative skills. La Sportiva has been my footwear of choice for over a decade of my climbing and has offered gear support on major trips, including two trips to the Indian Himalaya. I would love to partner with a company that has shown they believe in me and use the athlete platform to give back. More than anything I hope to feel supported in pushing my own limits, mentoring the next generation of climbers and creating captivating stories to tell along the way. I hope we can do it together!",
+        "text": "As an athlete for La Sportiva, I am interested in representing the brand through my broad range of athletic and creative skills, from big-wall free climbing and alpinism to writing, film, photography and gear testing. La Sportiva has been my footwear of choice for over a decade since my entry into the sport in 2014 through international expeditions to this day. La Sportiva has offered support in the form of gear on major trips, including to Chaukhamba 3 in the Garhwal Himalaya. I would love to partner with a company that has shown they believe in me and use the athlete platform to give back. I am seeking footwear support and athlete team consideration for 2027 as I continue to push my own limits, mentor the next generation of climbers and create captivating stories to tell along the way!",
         "logo": "images/lasportiva-logo.png",
         "coverCutout": "images/lasportiva-cover.jpg",
         "bringLabel": "Deliverables",
