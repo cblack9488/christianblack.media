@@ -562,32 +562,32 @@ window.CB_CONTENT = {
     "nextLabel": "Recent news and future projects",
     "news": [
       {
-        "when": "Nov 2026",
-        "text": "10-day ground-up free climbing attempt on *El Niño*, 5.13c/d, on El Capitan"
-      },
-      {
         "when": "May 2026",
         "text": "Expedition to Chaukhamba 3 in the Garhwal Himalaya, India"
+      },
+      {
+        "when": "Nov 2026",
+        "text": "10-day ground-up free climbing attempt on *El Niño*, 5.13c/d, on El Capitan"
       }
     ],
     "upcoming": [
       {
-        "when": "Fall 2027",
-        "text": "*El Niño* ground-up second attempt"
-      },
-      {
         "when": "Spring 2027",
         "text": "*Dreefee*, 5.13d, 12 pitches, Red Rocks, NV"
+      },
+      {
+        "when": "Fall 2027",
+        "text": "*El Niño* ground-up second attempt"
       }
     ],
     "creative": [
       {
-        "when": "Spring 2027",
-        "text": "[CONTENT](https://drive.google.com/file/d/1SJcqGKnnGkuK8GuBYyIP7Iv_irTyRzy-/view), skateboarding and lifestyle film"
+        "when": "Winter 26/27",
+        "text": "*Know Thyself*, short film on the philosophy of risk in the mountains"
       },
       {
-        "when": "",
-        "text": "*Know Thyself*, short film on the philosophy of risk in the mountains"
+        "when": "Spring 2027",
+        "text": "[CONTENT](https://drive.google.com/file/d/1SJcqGKnnGkuK8GuBYyIP7Iv_irTyRzy-/view), skateboarding and lifestyle film"
       }
     ],
     "pitches": {
