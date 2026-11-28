@@ -294,7 +294,7 @@ function buildHtml(C, pitch) {
     '<a href="' + siteUrl + '">' + esc(domain) + '</a></div></div>' +
     '<div class="sup"><span class="lab">Supported by</span>' +
     (supLogo ? '<a href="' + esc(K.supportUrl || siteUrl) + '" style="border:0">' + supLogo + '</a>' : '') + extras + '</div></div>' +
-    (pitch && pitch.coverCutout ? '<div class="cut" style="right:60px;top:40px;width:400px;height:320px;transform:rotate(3deg)"><img src="/' + esc(pitch.coverCutout) + '" alt=""></div>' : '') +
+    (pitch && pitch.coverCutout ? '<div class="cut" style="left:56px;top:40px;width:400px;height:300px;transform:rotate(-3deg)"><img src="/' + esc(pitch.coverCutout) + '" alt=""></div>' : '') +
     credit(P.cover) + '</section>');
 
   /* 2 — biography + crab pose + short bio */
@@ -321,7 +321,7 @@ function buildHtml(C, pitch) {
   /* 4 — outreach and community */
   pages.push('<section class="pg outreach">' + bgBlock(P.outreach) +
     '<div class="panel"><div class="lab">Outreach and community</div>' + rowsHtml(K.outreach, 'name', 'detail') + '</div>' +
-    (K.outreachCutout ? '<div class="cut" style="right:70px;bottom:78px;width:430px;height:330px;transform:rotate(-3deg)"><img src="/' + esc(K.outreachCutout) + '" alt=""></div>' : '') +
+    (K.outreachCutout ? '<div class="cut" style="left:70px;bottom:62px;width:400px;height:290px;transform:rotate(3deg)"><img src="/' + esc(K.outreachCutout) + '" alt=""></div>' : '') +
     credit(P.outreach) + foot(4) + '</section>');
 
   /* 5 — social reach + publications */
