@@ -623,6 +623,10 @@ window.CB_CONTENT = {
         "coverLogo": "images/lasportiva-logo-light.png",
         "partnersExtra": [
           {
+            "name": "[Patagonia](https://www.patagonia.com)",
+            "detail": "Expedition gear support to White Sapphire, 2023"
+          },
+          {
             "name": "[La Sportiva](https://www.lasportiva.com)",
             "detail": "Expedition gear support to Chaukhamba 3, 2026"
           },
