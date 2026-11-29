@@ -391,7 +391,7 @@ window.CB_CONTENT = {
       },
       {
         "name": "Film screenings",
-        "detail": "Hosted locally"
+        "detail": "Organized and hosted film screenings at the Patagonia store, Fisher Brewing, and The Front Climbing gym with proceeds going to benefit sponsors (Color the Wasatch, Southern Utah Wilderness Alliance, and Salt Lake County search and rescue team)"
       }
     ],
     "publications": [

@@ -135,7 +135,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .stat .sn { margin-top: 4px; font-size: 12px; color: #BCB4A2; }
 
 .outreach .scrim { background: linear-gradient(270deg, rgba(16,15,12,.05) 0%, rgba(16,15,12,.3) 100%); }
-.outreach .panel { position: absolute; left: 56px; top: 56px; width: 500px; }
+.outreach .panel { position: absolute; left: 56px; top: 40px; width: 610px; }
 .reach .scrim { background: rgba(16,15,12,.62); }
 .reach .panel { position: absolute; left: 56px; right: 56px; }
 .deliver .scrim { background: linear-gradient(90deg, rgba(16,15,12,.72) 0%, rgba(16,15,12,.25) 100%); }
@@ -358,7 +358,7 @@ function buildHtml(C, pitch) {
   /* 4 — outreach and community */
   pages.push('<section class="pg outreach">' + bgBlock(P.outreach) +
     '<div class="panel"><div class="lab">Outreach and community</div>' + rowsHtml(K.outreach, 'name', 'detail') + '</div>' +
-    (K.outreachCutout ? '<div class="cut" style="left:70px;bottom:62px;width:400px;height:290px;transform:rotate(3deg)"><img src="/' + esc(K.outreachCutout) + '" alt=""></div>' : '') +
+    (K.outreachCutout ? '<div class="cut" style="left:80px;bottom:44px;width:340px;height:236px;transform:rotate(3deg)"><img src="/' + esc(K.outreachCutout) + '" alt=""></div>' : '') +
     credit(P.outreach) + foot(4) + '</section>');
 
   /* 5 — social reach + publications */
