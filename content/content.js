@@ -639,7 +639,58 @@ window.CB_CONTENT = {
           "image": "images/lasportiva-bio.jpg",
           "focus": "62% 50%",
           "credit": "Photo · Vitaliy Musiyenko"
-        }
+        },
+        "brand": "La Sportiva"
+      },
+      "patagonia": {
+        "title": "Why Patagonia?",
+        "file": "christian-black-media-kit-patagonia.pdf",
+        "text": "Patagonia outerwear has been a staple of my climbing kit for more than the past decade. Aside from my genuine love for the gear and my closet of beat-up and hardworking Patagonia jackets, the philosophy of sustainability and community enrichment mirror my own motivations for how to use a platform for good. As a younger climber on the Yosemite Search and Rescue team, Patagonia was always supportive of our volunteer community in the form of discounts and team gear. In 2023, Patagonia provided crucial support to our expedition to the Kishtwar Himalaya, culminating in not just a difficult high-altitude first ascent, but an experience that changed my life as a climber and a storyteller. I would love to partner with a brand that shares my same vision of silliness, stoke and joy in the mountains and communities that surround us. I am seeking outerwear support and athlete/ambassador team consideration for 2027 as I continue to push my own limits, mentor the next generation of climbers and create captivating stories to tell along the way!",
+        "logo": "images/patagonia-logo.png",
+        "coverCutout": "images/lasportiva-cover.jpg",
+        "bringLabel": "Deliverables",
+        "bring": [
+          {
+            "name": "Gear testing and feedback",
+            "detail": "Hands on testing and product development feedback across the range of outerwear for rock, alpine and expedition climbing. Global use of products with broad audience reach across multiple disciplines."
+          },
+          {
+            "name": "Photo and film",
+            "detail": "Professional level photography and film skillset. Patagonia branding on supported creative work. Availability to shoot assignments with other Patagonia athletes."
+          },
+          {
+            "name": "Storytelling",
+            "detail": "Essays, features and trip reports on personal blog and/or Patagonia blog."
+          },
+          {
+            "name": "Community and mentorship",
+            "detail": "Ability to teach clinics, host events and film screenings and offer mentorship to younger athletes."
+          }
+        ],
+        "bioPhoto": {
+          "image": "images/lasportiva-crab.jpg",
+          "focus": "center"
+        },
+        "coverLogo": "images/patagonia-logo-light.png",
+        "partnersExtra": [
+          {
+            "name": "[Patagonia](https://www.patagonia.com)",
+            "detail": "Expedition gear support to White Sapphire, 2023"
+          },
+          {
+            "name": "[La Sportiva](https://www.lasportiva.com)",
+            "detail": "Expedition gear support to Chaukhamba 3, 2026"
+          },
+          {
+            "name": "[Blue Ice](https://www.blueice.com)",
+            "detail": "Expedition gear support to Chaukhamba 3, 2026"
+          }
+        ],
+        "brand": "Patagonia",
+        "coverLogoH": 30,
+        "coverLogoTop": 0,
+        "whySize": 14.5,
+        "bioSize": 10.3
       }
     },
     "outreachCutout": "images/outreach-screening.jpg"

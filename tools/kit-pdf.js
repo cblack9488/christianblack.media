@@ -92,14 +92,14 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .pitchbio .stackcol { position: absolute; left: 56px; right: 56px; top: 44px; bottom: 54px; display: flex; flex-direction: column; gap: 14px; }
 .pitchbio .toprow { display: flex; gap: 30px; align-items: stretch; }
 .pitchbio .toprow > .panel { position: static; width: 668px; height: auto; padding: 24px 32px; flex: none; }
-.pitchbio .toprow > .panel p { font-size: 10.8px; line-height: 1.42; margin-bottom: 7px; }
+.pitchbio .toprow > .panel p { font-size: var(--bs, 10.8px); line-height: 1.42; margin-bottom: 7px; }
 .pitchbio .side { position: static; width: 246px; display: flex; flex-direction: column; }
 .pitchside .crab { width: 246px; height: 180px; }
 .lcard { margin-top: 14px; flex: 1; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
 .lcard img { width: 100%; height: auto; }
 .bio .panel.whybox { position: static; width: auto; height: auto; padding: 20px 34px 14px; margin-top: auto; }
 .whybox .lab { margin-bottom: 10px; font-size: 12px; }
-.bio .whybox p { font-size: 15.5px; line-height: 1.46; color: #F0EADB; margin: 0; }
+.bio .whybox p { font-size: var(--ws, 15.5px); line-height: 1.46; color: #F0EADB; margin: 0; }
 .bio .panel.why { margin-top: 14px; padding: 18px 22px 14px; }
 .bio .why .whyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .bio .why .whyhead .lab { margin: 0; font-size: 10px; }
@@ -324,22 +324,22 @@ function buildHtml(C, pitch) {
     '<a href="' + siteUrl + '">' + esc(domain) + '</a></div></div>' +
     '<div class="sup"><span class="lab">Supported by</span>' +
     (supLogo ? '<a href="' + esc(K.supportUrl || siteUrl) + '" style="border:0">' + supLogo + '</a>' : '') + extras +
-    (pitch && pitch.coverLogo ? '<span class="nm">and maybe</span><img class="lsp" src="/' + esc(pitch.coverLogo) + '" alt="La Sportiva"><span class="nm">??</span>' : '') + '</div></div>' +
+    (pitch && pitch.coverLogo ? '<span class="nm">and maybe</span><img class="lsp" src="/' + esc(pitch.coverLogo) + '" style="height:' + (pitch.coverLogoH || 50) + 'px;top:' + (pitch.coverLogoTop == null ? -7 : pitch.coverLogoTop) + 'px" alt="' + esc(pitch.brand || '') + '"><span class="nm">??</span>' : '') + '</div></div>' +
     (pitch && pitch.coverCutout ? '<div class="cut" style="left:56px;top:40px;width:400px;height:300px;transform:rotate(-3deg)"><img src="/' + esc(pitch.coverCutout) + '" alt=""></div>' : '') +
     credit(P.cover) + '</section>');
 
   /* 2 — biography + crab pose + short bio */
   pages.push('<section class="pg bio' + (pitch ? ' pitchbio' : '') + '">' + bgBlock(P.bio) +
-    (pitch ? '<div class="stackcol"><div class="toprow">' : '') +
+    (pitch ? '<div class="stackcol"' + (pitch.bioSize ? ' style="--bs:' + pitch.bioSize + 'px"' : '') + '><div class="toprow">' : '') +
     '<div class="panel"><div class="lab">Biography</div>' + paras(K.bio) + '</div>' +
     '<div class="side' + (pitch ? ' pitchside' : '') + '">' + (() => {
       const cp = (pitch && pitch.bioPhoto) ? pitch.bioPhoto : P.crab;
       return cp && cp.image ? '<div class="crabwrap"><img class="crab" src="/' + esc(cp.image) + '" style="object-position:' + esc(cp.focus || 'center') + '" alt="">' +
         (pitch && pitch.bioPhoto && cp.credit ? '<div class="cr2">' + esc(cp.credit) + '</div>' : '') + '</div>' : '';
     })() +
-    (pitch ? (pitch.logo ? '<div class="lcard"><img src="/' + esc(pitch.logo) + '" alt="La Sportiva"></div>' : '')
+    (pitch ? (pitch.logo ? '<div class="lcard"><img src="/' + esc(pitch.logo) + '" alt="' + esc(pitch.brand || '') + '"></div>' : '')
       : (K.shortBio ? '<div class="panel short"><div class="lab">Short bio</div><p>' + inl(K.shortBio) + '</p></div>' : '')) +
-    '</div>' + (pitch ? '</div><div class="panel whybox"><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div></div>' : '') +
+    '</div>' + (pitch ? '</div><div class="panel whybox"' + (pitch.whySize ? ' style="--ws:' + pitch.whySize + 'px"' : '') + '><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div></div>' : '') +
     credit(P.bio) + foot(2) + '</section>');
 
   /* 3 — climbing highlights, one photograph each */
