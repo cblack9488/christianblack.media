@@ -1039,7 +1039,8 @@ window.CB_CONTENT = {
         "coverLogoH": 30,
         "coverLogoTop": 0,
         "whySize": 14.5,
-        "bioSize": 10.3
+        "bioSize": 10.3,
+        "logoBare": true
       }
     },
     "outreachCutout": "images/outreach-screening.jpg",

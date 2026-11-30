@@ -97,6 +97,8 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .pitchside .crab { width: 246px; height: 180px; }
 .lcard { margin-top: 14px; flex: 1; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
 .lcard img { width: 100%; height: auto; }
+.lcard.bare { background: none; box-shadow: none; padding: 0; flex: 0 0 auto; justify-content: flex-start; margin-top: 18px; }
+.lcard.bare img { border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
 .bio .panel.whybox { position: static; width: auto; height: auto; padding: 20px 34px 14px; margin-top: auto; }
 .whybox .lab { margin-bottom: 10px; font-size: 12px; }
 .bio .whybox p { font-size: var(--ws, 15.5px); line-height: 1.46; color: #F0EADB; margin: 0; }
@@ -337,7 +339,7 @@ function buildHtml(C, pitch) {
       return cp && cp.image ? '<div class="crabwrap"><img class="crab" src="/' + esc(cp.image) + '" style="object-position:' + esc(cp.focus || 'center') + '" alt="">' +
         (pitch && pitch.bioPhoto && cp.credit ? '<div class="cr2">' + esc(cp.credit) + '</div>' : '') + '</div>' : '';
     })() +
-    (pitch ? (pitch.logo ? '<div class="lcard"><img src="/' + esc(pitch.logo) + '" alt="' + esc(pitch.brand || '') + '"></div>' : '')
+    (pitch ? (pitch.logo ? '<div class="lcard' + (pitch.logoBare ? ' bare' : '') + '"><img src="/' + esc(pitch.logo) + '" alt="' + esc(pitch.brand || '') + '"></div>' : '')
       : (K.shortBio ? '<div class="panel short"><div class="lab">Short bio</div><p>' + inl(K.shortBio) + '</p></div>' : '')) +
     '</div>' + (pitch ? '</div><div class="panel whybox"' + (pitch.whySize ? ' style="--ws:' + pitch.whySize + 'px"' : '') + '><div class="lab">' + esc(pitch.title) + '</div>' + paras(pitch.text) + '</div></div>' : '') +
     credit(P.bio) + foot(2) + '</section>');
