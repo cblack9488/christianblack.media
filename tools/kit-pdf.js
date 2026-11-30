@@ -352,7 +352,7 @@ function buildHtml(C, pitch) {
   }).join('');
   pages.push('<section class="pg hl"><div class="scrim"></div>' +
     '<div class="head"><span class="lab">' + esc(K.highlightsLabel || 'Climbing highlights') + '</span>' +
-    '<span class="lab"><a href="' + siteUrl + 'ticklist.html">Full climbing résumé ↗</a></span></div>' +
+    '<span class="lab"><a href="' + siteUrl + 'press/christian-black-climbing-resume.pdf">Full climbing résumé ↗</a></span></div>' +
     '<div class="grid">' + tiles + '</div>' + foot(3) + '</section>');
 
   /* 4 — outreach and community */

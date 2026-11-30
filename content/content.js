@@ -210,6 +210,351 @@ window.CB_CONTENT = {
       "image": "images/header.jpg",
       "focus": "center 55%",
       "credit": "Photo · Chase Hathaway"
+    },
+    "resume": {
+      "title": "Climbing résumé",
+      "intro": "Alpine routes, big walls, free climbs and expeditions",
+      "bands": [
+        {
+          "id": "up-high",
+          "label": "Up high",
+          "blurb": "Alpinism",
+          "image": "images/up-high.jpg",
+          "focus": "center 45%",
+          "credit": "Photo · Christian Black",
+          "items": [
+            {
+              "year": "2026",
+              "name": "Aguja Mermoz",
+              "grade": "Pilar Rojo",
+              "detail": "Fitz Roy massif · summit 2,732 m (8,963 ft)",
+              "url": "words/patagonia-pt-2-a-near-tragedy.html"
+            },
+            {
+              "year": "2026",
+              "name": "Expedition to the Garhwal Himalaya, Chaukhamba III (no summit)",
+              "grade": "",
+              "detail": "Garhwal Himalaya, India · peak 6,974 m (22,880 ft)",
+              "url": "words/garhwal-himalaya.html"
+            },
+            {
+              "year": "2025",
+              "name": "Alpamayo, French Direct",
+              "grade": "D · 60° snow and ice",
+              "detail": "Cordillera Blanca, Peru · summit 5,947 m (19,511 ft)",
+              "url": "words/fight-or-flight.html"
+            },
+            {
+              "year": "2024",
+              "name": "Dragon’s Spine",
+              "grade": "Via Two Towers · 5.10",
+              "detail": "Pika Glacier, Alaska Range, Alaska"
+            },
+            {
+              "year": "2023",
+              "name": "White Sapphire, “Brilliant Blue” (first ascent)",
+              "grade": "AI3 M7+ · 850 m",
+              "detail": "Kishtwar Himalaya, India · summit 6,040 m (19,816 ft)",
+              "url": "words/brilliant-blue-first-all-american-expedition-to-india-s-kish.html"
+            },
+            {
+              "year": "2022",
+              "name": "Denali, West Buttress",
+              "grade": "Denali Rescue Volunteer patrol",
+              "detail": "Alaska Range, Alaska · summit 6,190 m (20,310 ft)"
+            },
+            {
+              "year": "2022",
+              "name": "Mt. Huntington (attempt)",
+              "grade": "",
+              "detail": "Alaska Range, Alaska · peak 3,731 m (12,240 ft)"
+            },
+            {
+              "year": "2020",
+              "name": "Fitz Roy, Afanassieff route (Northwest Ridge)",
+              "grade": "5,000 ft",
+              "detail": "El Chaltén, Patagonia · summit 3,405 m (11,171 ft)",
+              "url": "words/patagonia-pt-1-success.html"
+            },
+            {
+              "year": "2020",
+              "name": "Aguja Guillaumet",
+              "grade": "",
+              "detail": "Fitz Roy massif · summit 2,579 m (8,461 ft)",
+              "url": "words/patagonia-pt-2-a-near-tragedy.html"
+            },
+            {
+              "year": "2020",
+              "name": "Aguja de la S",
+              "grade": "",
+              "detail": "Fitz Roy massif · summit 2,335 m (7,661 ft)"
+            },
+            {
+              "year": "2019",
+              "name": "Cathedral Traverse",
+              "grade": "Grade IV · to 5.8",
+              "detail": "Grand Teton National Park, Wyoming · Teewinot 3,757 m, Mt Owen 3,940 m, Grand Teton 4,199 m (13,775 ft)"
+            }
+          ]
+        },
+        {
+          "id": "on-the-walls",
+          "label": "On the walls",
+          "blurb": "Big wall and multipitch free climbing",
+          "image": "images/on-the-walls.jpg",
+          "focus": "center 42%",
+          "credit": "Photo · Scott Bennet",
+          "items": [
+            {
+              "year": "2026",
+              "name": "El Niño (ground-up attempt)",
+              "grade": "5.13c",
+              "detail": "El Capitan, Yosemite"
+            },
+            {
+              "year": "2025",
+              "name": "“Desert Solitaire”",
+              "grade": "5.13b · 11 pitches",
+              "detail": ""
+            },
+            {
+              "year": "2025",
+              "name": "“Westie Face”",
+              "grade": "5.13a · 8 pitches",
+              "detail": "Leaning Tower, Yosemite"
+            },
+            {
+              "year": "2025",
+              "name": "“Jet Stream”",
+              "grade": "5.13a · 6 pitches",
+              "detail": "Jet Stream Wall, Red Rocks, Nevada"
+            },
+            {
+              "year": "2024",
+              "name": "“Golden Gate”",
+              "grade": "5.13a · 36 pitches",
+              "detail": "El Capitan, Yosemite",
+              "url": "words/the-golden-handcuffs.html"
+            },
+            {
+              "year": "2023",
+              "name": "Lotus Flower Tower, Southeast Face",
+              "grade": "18 pitches",
+              "detail": "Cirque of the Unclimbables, NWT",
+              "url": "words/cirque-of-the-unclimbables-2023-climb-and-packraft.html"
+            },
+            {
+              "year": "2023",
+              "name": "“Riders on the Storm”",
+              "grade": "5.12d · 10 pitches",
+              "detail": "East Huey Spire, Cirque of the Unclimbables, NWT",
+              "url": "words/cirque-of-the-unclimbables-2023-climb-and-packraft.html"
+            },
+            {
+              "year": "2022",
+              "name": "“Velvet Tongue”",
+              "grade": "5.12d",
+              "detail": "Black Velvet Canyon, Red Rocks, Nevada"
+            },
+            {
+              "year": "",
+              "name": "Eleven ascents of El Capitan",
+              "grade": "",
+              "detail": "West Face · Lurking Fear · Freerider · The Nose (×4) · Golden Gate · El Niño · Zodiac · The Shield"
+            }
+          ]
+        },
+        {
+          "id": "down-low",
+          "label": "Down low",
+          "blurb": "Sport climbing and bouldering",
+          "image": "images/down-low.jpg",
+          "focus": "center 38%",
+          "credit": "Photo · Dan Teitelbaum",
+          "items": [
+            {
+              "year": "2026",
+              "name": "“America’s Most Wanted”",
+              "grade": "5.13c",
+              "detail": ""
+            },
+            {
+              "year": "2026",
+              "name": "“Shadow Play” (crux pitch only)",
+              "grade": "5.13c",
+              "detail": "Mt Charleston, Nevada"
+            },
+            {
+              "year": "2026",
+              "name": "“Gato Negro” (sit)",
+              "grade": "V10",
+              "detail": "El Chaltén, Argentina"
+            },
+            {
+              "year": "2026",
+              "name": "“El Amigo de tu Enemigo”",
+              "grade": "V10",
+              "detail": "El Chaltén, Argentina"
+            },
+            {
+              "year": "2025",
+              "name": "“The Force”",
+              "grade": "V9",
+              "detail": "Yosemite Valley"
+            },
+            {
+              "year": "2025",
+              "name": "“Midnight Lightning”",
+              "grade": "V8",
+              "detail": "Yosemite Valley"
+            },
+            {
+              "year": "2022",
+              "name": "“Dante’s Inferno” (extension)",
+              "grade": "5.13d",
+              "detail": ""
+            },
+            {
+              "year": "2022",
+              "name": "“BS5”",
+              "grade": "V9",
+              "detail": "Red Rocks, Nevada"
+            }
+          ]
+        },
+        {
+          "id": "far-away",
+          "label": "Expeditions",
+          "blurb": "Trips to remote ranges",
+          "image": "images/far-away.jpg",
+          "focus": "center 45%",
+          "credit": "Photo · Hayden Wyatt",
+          "items": [
+            {
+              "year": "2020/2026",
+              "name": "Patagonia ×2",
+              "grade": "",
+              "detail": "El Chaltén, Argentina · Fitz Roy 3,405 m (11,171 ft)",
+              "url": "words/patagonia-pt-1-success.html"
+            },
+            {
+              "year": "2023/2026",
+              "name": "Indian Himalaya ×2",
+              "grade": "",
+              "detail": "Kishtwar (White Sapphire 6,040 m) and Garhwal (Chaukhamba III 6,974 m)",
+              "url": "words/garhwal-himalaya.html"
+            },
+            {
+              "year": "2025",
+              "name": "Peru",
+              "grade": "",
+              "detail": "Cordillera Blanca · Alpamayo 5,947 m (19,511 ft)",
+              "url": "words/fight-or-flight.html"
+            },
+            {
+              "year": "2022/2024",
+              "name": "Alaska Range ×2",
+              "grade": "",
+              "detail": "Alaska · Denali 6,190 m (20,310 ft)"
+            },
+            {
+              "year": "2023",
+              "name": "Northwest Territories",
+              "grade": "",
+              "detail": "Cirque of the Unclimbables · Lotus Flower Tower 2,570 m (8,430 ft) · 220 mile packraft exit",
+              "url": "words/cirque-of-the-unclimbables-2023-climb-and-packraft.html"
+            },
+            {
+              "year": "2019",
+              "name": "Southeast China",
+              "grade": "",
+              "detail": "Getu"
+            }
+          ],
+          "extra": {
+            "label": "Mixed and ice",
+            "items": [
+              {
+                "year": "2026",
+                "name": "“Hydrophobia”",
+                "grade": "WI5",
+                "detail": "Ghost Wilderness, Canada"
+              },
+              {
+                "year": "2026",
+                "name": "“Curtain Call”",
+                "grade": "WI6",
+                "detail": "Icefields Parkway, Canada"
+              },
+              {
+                "year": "2026",
+                "name": "“Whiteman Falls”",
+                "grade": "WI5",
+                "detail": "Kananaskis, Canada"
+              },
+              {
+                "year": "2024",
+                "name": "“Suez Canal”",
+                "grade": "M8",
+                "detail": "Hyalite Canyon, Montana"
+              },
+              {
+                "year": "2022",
+                "name": "“Circus in Town”",
+                "grade": "M9",
+                "detail": "Fitness Den, Utah"
+              }
+            ]
+          }
+        },
+        {
+          "id": "first-ascents",
+          "label": "First ascents",
+          "blurb": "New routes",
+          "image": "images/alpine-white-sapphire.jpg",
+          "focus": "center 45%",
+          "credit": "",
+          "items": [
+            {
+              "year": "2023",
+              "name": "“Brilliant Blue”, White Sapphire",
+              "grade": "AI3 M7+ · 850 m",
+              "detail": "Kishtwar Himalaya, India · with Vitaliy Musiyenko and Hayden Wyatt",
+              "url": "words/brilliant-blue-first-all-american-expedition-to-india-s-kish.html"
+            },
+            {
+              "year": "2021",
+              "name": "“Panda Express”",
+              "grade": "5.11 · Grade VI",
+              "detail": "Bubbs Creek Wall · with Vitaliy Musiyenko"
+            },
+            {
+              "year": "2020",
+              "name": "“Searchin’ for Scoops”",
+              "grade": "5.11b · 4 pitches",
+              "detail": "The Wild Granites, Nevada · with Schuyler Collett"
+            },
+            {
+              "year": "2019",
+              "name": "“Bunnell Boa”",
+              "grade": "5.11a · 14 pitches",
+              "detail": "Bunnell Point, Yosemite Valley · with Vitaliy Musiyenko"
+            },
+            {
+              "year": "2018",
+              "name": "“Fingerin’ It Out”",
+              "grade": "5.11c · 1 pitch",
+              "detail": "Kings Canyon National Park"
+            },
+            {
+              "year": "2018",
+              "name": "“The Gymnast”",
+              "grade": "5.11a · 1 pitch",
+              "detail": "Kings Canyon National Park"
+            }
+          ]
+        }
+      ]
     }
   },
   "home": {
