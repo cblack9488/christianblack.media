@@ -393,7 +393,7 @@ function buildHtml(C, pitch) {
     '<div class="col"><div class="panel"><div class="lab">' + (pitch && pitch.bring ? esc(pitch.bringLabel || 'What I would bring') : 'Deliverables') + '</div>' +
     rowsHtml(pitch && pitch.bring ? pitch.bring : K.services, 'name', 'detail') +
     (!pitch && K.servicesNote ? '<p class="note">' + inl(K.servicesNote) + '</p>' : '') + '</div>' +
-    '<div class="panel"><div class="lab">Partners</div>' + rowsHtml((K.partners || []).concat((pitch && pitch.partnersExtra) || []), 'name', 'detail') + '</div></div>' +
+    '<div class="panel"><div class="lab">Partners</div>' + rowsHtml((K.partners || []).concat((pitch ? pitch.partnersExtra : K.partnersExtra) || []), 'name', 'detail') + '</div></div>' +
     credit(P.deliver) + foot(7) + '</section>');
 
   /* 8 — recent news and future projects */

@@ -1042,7 +1042,21 @@ window.CB_CONTENT = {
         "bioSize": 10.3
       }
     },
-    "outreachCutout": "images/outreach-screening.jpg"
+    "outreachCutout": "images/outreach-screening.jpg",
+    "partnersExtra": [
+      {
+        "name": "[Patagonia](https://www.patagonia.com)",
+        "detail": "Expedition gear support to White Sapphire, 2023"
+      },
+      {
+        "name": "[La Sportiva](https://www.lasportiva.com)",
+        "detail": "Expedition gear support to Chaukhamba 3, 2026"
+      },
+      {
+        "name": "[Blue Ice](https://www.blueice.com)",
+        "detail": "Expedition gear support to Chaukhamba 3, 2026"
+      }
+    ]
   },
   "photography": {
     "kicker": "Photography",
