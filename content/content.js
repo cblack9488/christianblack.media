@@ -994,7 +994,7 @@ window.CB_CONTENT = {
       "patagonia": {
         "title": "Why Patagonia?",
         "file": "christian-black-media-kit-patagonia.pdf",
-        "text": "Patagonia outerwear has been a staple of my climbing kit for more than the past decade. Aside from my genuine love for the gear and my closet of beat-up and hardworking Patagonia jackets, the philosophy of sustainability and community enrichment mirror my own motivations for how to use a platform for good. As a younger climber on the Yosemite Search and Rescue team, Patagonia was always supportive of our volunteer community in the form of discounts and team gear. In 2023, Patagonia provided crucial support to our expedition to the Kishtwar Himalaya, culminating in not just a difficult high-altitude first ascent, but an experience that changed my life as a climber and a storyteller. I would love to partner with a brand that shares my same vision of silliness, stoke and joy in the mountains and communities that surround us. I am seeking outerwear support and athlete/ambassador team consideration for 2027 as I continue to push my own limits, mentor the next generation of climbers and create captivating stories to tell along the way!",
+        "text": "Patagonia outerwear has been a staple of my climbing kit for more than the past decade. Aside from my genuine love for the gear and my closet of beat-up and hardworking Patagonia jackets, the philosophy of sustainability and community enrichment mirror my own motivations for how to use a platform for good. As a younger climber on the Yosemite Search and Rescue team, Patagonia was always supportive of our volunteer community in the form of discounts and team gear. In 2023, Patagonia provided crucial support to our expedition to the Kishtwar Himalaya, culminating in not just a difficult new first ascent, but an experience that changed my life as a climber and a storyteller.\n\nMoreover, Patagonia’s core values of environmental stewardship align deeply with my own. In my day job as an environmental consultant and field biologist, I see first-hand the impact of environmental policy in the U.S. as I work to help protect sensitive resources and wildlife such as the Mojave desert tortoise, desert kit fox, burrowing owls and nesting birds. I would love to partner with a brand that shares my same vision of silliness, stoke and stewardship in the mountains, communities and lands that surround us. As such, I am seeking outerwear support and athlete/ambassador team consideration for 2027.",
         "logo": "images/patagonia-logo.png",
         "coverCutout": "images/lasportiva-cover.jpg",
         "bringLabel": "Deliverables",
@@ -1038,7 +1038,7 @@ window.CB_CONTENT = {
         "brand": "Patagonia",
         "coverLogoH": 30,
         "coverLogoTop": 0,
-        "whySize": 14.5,
+        "whySize": 13.5,
         "bioSize": 10.3,
         "logoBare": true
       }

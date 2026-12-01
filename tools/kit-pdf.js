@@ -102,6 +102,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .bio .panel.whybox { position: static; width: auto; height: auto; padding: 20px 34px 14px; margin-top: auto; }
 .whybox .lab { margin-bottom: 10px; font-size: 12px; }
 .bio .whybox p { font-size: var(--ws, 15.5px); line-height: 1.46; color: #F0EADB; margin: 0; }
+.bio .whybox p + p { margin-top: 7px; }
 .bio .panel.why { margin-top: 14px; padding: 18px 22px 14px; }
 .bio .why .whyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
 .bio .why .whyhead .lab { margin: 0; font-size: 10px; }
