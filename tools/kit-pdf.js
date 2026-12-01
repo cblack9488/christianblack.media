@@ -89,17 +89,17 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .bio .short .lab { margin-bottom: 12px; }
 .crabwrap { position: relative; }
 .cr2 { position: absolute; right: 8px; bottom: 6px; font-size: 8.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(30,30,30,.85); background: rgba(240,234,219,.7); padding: 2px 5px; border-radius: 2px; }
-.pitchbio .stackcol { position: absolute; left: 56px; right: 56px; top: 44px; bottom: 54px; display: flex; flex-direction: column; gap: 14px; }
+.pitchbio .stackcol { position: absolute; left: 56px; right: 56px; top: 44px; bottom: 68px; display: flex; flex-direction: column; gap: 14px; }
 .pitchbio .toprow { display: flex; gap: 30px; align-items: stretch; }
 .pitchbio .toprow > .panel { position: static; width: 668px; height: auto; padding: 24px 32px; flex: none; }
 .pitchbio .toprow > .panel p { font-size: var(--bs, 10.8px); line-height: 1.42; margin-bottom: 7px; }
 .pitchbio .side { position: static; width: 246px; display: flex; flex-direction: column; }
 .pitchside .crab { width: 246px; height: 180px; }
-.lcard { margin-top: 14px; flex: 1; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
+.lcard { margin-top: 14px; flex: 1; background: #fff; border-radius: 6px; display: flex; align-items: center; justify-content: center; padding: 18px; }
 .lcard img { width: 100%; height: auto; }
 .lcard.bare { background: none; box-shadow: none; padding: 0; flex: 0 0 auto; justify-content: flex-start; margin-top: 18px; }
-.lcard.bare img { border-radius: 4px; box-shadow: 0 6px 18px rgba(0,0,0,.4); }
-.bio .panel.whybox { position: static; width: auto; height: auto; padding: 20px 34px 14px; margin-top: auto; }
+.lcard.bare img { border-radius: 4px; }
+.bio .panel.whybox { position: static; width: auto; height: auto; padding: 16px 30px 12px; margin-top: auto; }
 .whybox .lab { margin-bottom: 10px; font-size: 12px; }
 .bio .whybox p { font-size: var(--ws, 15.5px); line-height: 1.46; color: #F0EADB; margin: 0; }
 .bio .whybox p + p { margin-top: 7px; }
@@ -168,7 +168,7 @@ a { color: #ECE6D4; text-decoration: none; border-bottom: 1px solid rgba(236,230
 .audience.pitch .stat .sn { font-size: 11px; }
 .audience.pitch .row { padding: 7px 0; }
 .audience.pitch .bar { margin-bottom: 8px; }
-.cut { position: absolute; background: #F0EADB; padding: 9px 9px 34px; box-shadow: 0 8px 22px rgba(0,0,0,.55); z-index: 3; }
+.cut { position: absolute; background: #F0EADB; padding: 9px 9px 34px; z-index: 3; }
 .cut img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ncols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 16px; }
 .nrow { padding: 12px 0; border-top: 1px solid rgba(216,209,191,.2); }

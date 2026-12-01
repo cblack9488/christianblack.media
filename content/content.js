@@ -1038,8 +1038,8 @@ window.CB_CONTENT = {
         "brand": "Patagonia",
         "coverLogoH": 30,
         "coverLogoTop": 0,
-        "whySize": 13.5,
-        "bioSize": 10.3,
+        "whySize": 11.8,
+        "bioSize": 9.5,
         "logoBare": true
       }
     },
