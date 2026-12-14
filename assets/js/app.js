@@ -1650,7 +1650,10 @@
 
     var list = el('div', { class: 'posts', 'data-sort': 'journal.entries' });
     entries.forEach(function (e, i) {
-      var a = el('a', { class: 'post', href: CB.entryHref(e.id), 'data-i': i });
+      /* An entry published elsewhere ("url") opens the outlet's page. */
+      var a = el('a', e.url && !e.body
+        ? { class: 'post', href: e.url, target: '_blank', rel: 'noopener', 'data-i': i }
+        : { class: 'post', href: CB.entryHref(e.id), 'data-i': i });
 
       var thumb = el('div', { class: 'post__thumb' });
       var src = CB.resolveSrc(e.thumb || e.cover);
@@ -1662,7 +1665,8 @@
       t.appendChild(el('h2', { class: 'post__title', text: e.title || 'Untitled' }));
       var ex = e.comingSoon ? '' : (e.lede || excerpt(e.body));
       if (ex) t.appendChild(el('p', { class: 'post__excerpt', text: ex }));
-      t.appendChild(el('span', { class: 'post__more', text: e.comingSoon ? 'Coming soon' : 'Read \u2192' }));
+      t.appendChild(el('span', { class: 'post__more', text: e.comingSoon ? 'Coming soon'
+        : (e.url && !e.body ? 'Read on ' + (e.outlet || 'the publisher\u2019s site').replace(/^the /, '') + ' \u2197' : 'Read \u2192') }));
       a.appendChild(t);
 
       a.appendChild(el('div', { class: 'band__fade' }));
@@ -1791,6 +1795,17 @@
       return;
     }
     CB.currentEntry = e;
+    /* Published elsewhere: the lede and a way through to the full piece. */
+    if (e.url && !e.body) {
+      if (e.lede) art.appendChild(el('blockquote', { class: 'pullquote', text: e.lede }));
+      var out = el('a', { class: 'related__link', href: e.url, target: '_blank', rel: 'noopener' });
+      out.appendChild(el('span', { class: 'related__label',
+        text: 'Read the full piece on ' + (e.outlet || 'the publisher\u2019s site') + ' \u2197' }));
+      art.appendChild(out);
+      art.appendChild(el('a', { class: 'back', href: CB.hrefFor('journal'), text: '\u2190 All words' }));
+      root.appendChild(art);
+      return;
+    }
     if (e.pullquote) art.appendChild(el('blockquote', { class: 'pullquote', text: e.pullquote }));
     renderBody(art, e.body, e.title ? 'From \u201c' + e.title + '\u201d' : '');
     art.appendChild(el('a', { class: 'back', href: CB.hrefFor('journal'), text: '\u2190 All words' }));

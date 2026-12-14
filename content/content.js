@@ -81,11 +81,11 @@ window.CB_CONTENT = {
             "year": 2025
           },
           {
-            "name": "Failure or success? A trip to the Garhwal Himalaya",
+            "name": "Know Thyself: A Philosophy of Risk in the Mountains",
             "grade": "",
             "detail": "",
             "note": "",
-            "url": "words/garhwal-himalaya.html",
+            "url": "https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains",
             "year": 2026
           }
         ]
@@ -235,7 +235,7 @@ window.CB_CONTENT = {
               "name": "Expedition to the Garhwal Himalaya, Chaukhamba III (no summit)",
               "grade": "",
               "detail": "Garhwal Himalaya, India · peak 6,974 m (22,880 ft)",
-              "url": "words/garhwal-himalaya.html"
+              "url": "https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains"
             },
             {
               "year": "2025",
@@ -442,7 +442,7 @@ window.CB_CONTENT = {
               "name": "Indian Himalaya ×2",
               "grade": "",
               "detail": "Kishtwar (White Sapphire 6,040 m) and Garhwal (Chaukhamba III 6,974 m)",
-              "url": "words/garhwal-himalaya.html"
+              "url": "https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains"
             },
             {
               "year": "2025",
@@ -644,7 +644,7 @@ window.CB_CONTENT = {
       },
       {
         "name": "Writing",
-        "detail": "[Essays, features and trip reports](https://christianblack.media/journal.html), plus [instructional articles](https://www.climbing.com/byline/christian-black/) and [gear reviews and testing](https://gearjunkie.com/author/cblack)."
+        "detail": "[Essays, features and trip reports](https://christianblack.media/journal.html), including [“Know Thyself”](https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains) for the Hyperlite Mountain Gear blog, plus [instructional articles](https://www.climbing.com/byline/christian-black/) and [gear reviews and testing](https://gearjunkie.com/author/cblack)."
       }
     ],
     "partners": [
@@ -744,6 +744,10 @@ window.CB_CONTENT = {
       }
     ],
     "publications": [
+      {
+        "name": "[Hyperlite Mountain Gear](https://www.hyperlitemountaingear.com/)",
+        "detail": "Essay: [“Know Thyself”](https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains), a philosophy of risk in the mountains, from the Chaukhamba III expedition, Garhwal Himalaya (2026)"
+      },
       {
         "name": "[American Alpine Journal](https://publications.americanalpineclub.org/)",
         "detail": "[“Brilliant Blue”](https://publications.americanalpineclub.org/articles/13201216837), first ascent of White Sapphire, Kishtwar Valley (2023)"
@@ -912,7 +916,7 @@ window.CB_CONTENT = {
     "news": [
       {
         "when": "May 2026",
-        "text": "Expedition to Chaukhamba 3 in the Garhwal Himalaya, India"
+        "text": "Expedition to Chaukhamba 3 in the Garhwal Himalaya, India, written up as [*Know Thyself*](https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains) on the Hyperlite Mountain Gear blog (Dec 2026)"
       },
       {
         "when": "Nov 2026",
@@ -1393,17 +1397,20 @@ window.CB_CONTENT = {
     "lede": "Essays, trip reports, techniques, and beta",
     "entries": [
       {
-        "id": "garhwal-himalaya",
-        "title": "Failure or success? A trip to the Garhwal Himalaya",
-        "date": "",
-        "dateLabel": "",
-        "meta": "Trip report",
-        "lede": "",
+        "id": "know-thyself",
+        "title": "Know Thyself: A Philosophy of Risk in the Mountains",
+        "date": "2026-12-14",
+        "dateLabel": "December 2026",
+        "meta": "Essay · Hyperlite Mountain Gear",
+        "lede": "Turning back on Chaukhamba III in the Garhwal Himalaya, and why knowing your own limits matters as much as reading the mountain.",
         "cover": "images/words-second.jpg",
         "thumb": "images/words-second.jpg",
-        "credits": [],
+        "credits": [
+          "Words and photos by Christian Black"
+        ],
         "pullquote": "",
-        "comingSoon": true,
+        "url": "https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains",
+        "outlet": "the Hyperlite Mountain Gear blog",
         "body": ""
       },
       {
@@ -1609,6 +1616,17 @@ window.CB_CONTENT = {
       "poster": ""
     },
     "links": [
+      {
+        "id": "hyperlite-know-thyself",
+        "kind": "Published writing",
+        "publication": "Hyperlite Mountain Gear",
+        "title": "Know Thyself",
+        "year": "2026",
+        "url": "https://hyperlitemountaingear.com/blogs/the-trailhead/know-thyself-christian-black-and-a-philosophy-of-risk-in-the-mountains",
+        "note": "A philosophy of risk in the mountains, Garhwal Himalaya",
+        "logo": "images/hmg-logo.png",
+        "thumb": "images/words-second.jpg"
+      },
       {
         "id": "aaj",
         "kind": "Published writing",

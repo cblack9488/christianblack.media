@@ -114,7 +114,8 @@ const ENTRY_PAGES = ENTRIES.map(e => ({
   kicker: e.meta || 'Journal',
   desc: e.comingSoon ? (e.lede || 'Coming soon.') : clamp(e.lede || plainBody(e.body), 180),
   image: e.cover || e.thumb,
-  noindex: !!e.comingSoon,
+  /* Published elsewhere: the outlet's page is the real one. */
+  noindex: !!e.comingSoon || !!(e.url && !e.body),
   depth: 1
 }));
 
