@@ -1402,7 +1402,7 @@ window.CB_CONTENT = {
         "date": "2026-12-14",
         "dateLabel": "December 2026",
         "meta": "Essay · Hyperlite Mountain Gear",
-        "lede": "Turning back on Chaukhamba III in the Garhwal Himalaya, and why knowing your own limits matters as much as reading the mountain.",
+        "lede": "A trip to the Garhwal Himalaya and lessons learned",
         "cover": "images/words-second.jpg",
         "thumb": "images/words-second.jpg",
         "credits": [
